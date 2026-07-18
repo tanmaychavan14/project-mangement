@@ -12,7 +12,7 @@ public class GroupEventProducer {
     public GroupEventProducer(KafkaTemplate<String, GroupCreatedEvent> kafkaTemplate) {
         this.kafkaTemplate = kafkaTemplate;
     }
-
+//done
     public void publishGroupCreatedEvent(GroupCreatedEvent event) {
         kafkaTemplate.send("group-created-topic", event);
     }

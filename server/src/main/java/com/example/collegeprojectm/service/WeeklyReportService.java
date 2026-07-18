@@ -15,7 +15,9 @@ import java.util.List;
 
 @Service
 
-public class WeeklyReportService {
+public class
+
+WeeklyReportService {
 
     private final WeeklyReportRepository weeklyReportRepository;
     private final StudentGroupRepository studentGroupRepository;
