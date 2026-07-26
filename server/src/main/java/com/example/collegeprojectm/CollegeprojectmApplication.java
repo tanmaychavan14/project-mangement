@@ -10,6 +10,7 @@ public class CollegeprojectmApplication {
 
         SpringApplication.run(CollegeprojectmApplication.class, args);
         System.out.println("hello");
+        System.out.println("hello");
 	}
 
 }
